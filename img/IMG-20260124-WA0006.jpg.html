@@ -1,0 +1,23 @@
+.cert{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+.cert img{
+  width:100%;
+  max-width:300px;
+  height:auto; 
+  border-radius:20px;
+  object-fit:cover;
+  transition:0.4s;
+  display:block;
+  margin-bottom:10px;
+}
+.cert img:hover{transform:scale(1.08);}
+@media(max-width:900px){section{padding:25px;}}
+@media(max-width:600px){
+  header h1{font-size:2rem;}
+  .btn{padding:10px 18px;}
+  .grid{grid-template-columns:1fr;}
+}
